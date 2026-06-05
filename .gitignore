@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.python.version
+
+# Virtual environments
+venv/
+.env/
+env/
+.conda/
+
+# Conda environment files
+*.conda
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Data
+data/raw/
+data/processed/
+*.parquet
+*.feather
+*.csv
+*.zip
+
+# Logs
+*.log
+
+# Python packaging
+*.egg-info/
+.dist-info/
+
+# OS
+.DS_Store

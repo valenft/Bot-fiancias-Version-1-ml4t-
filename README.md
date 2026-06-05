@@ -1,2 +1,26 @@
-# Bot-fiancias-Version-1-ml4t-
-Desarrollo de un sistema de inversión cuantitativa para CEDEARs basado en Machine Learning y la metodología ML4T. El proyecto utiliza factores predictivos, modelos de ranking de activos y backtesting realista para construir una cartera optimizada y evaluada mediante métricas financieras y estadísticas.
+# Bot Finanzas V1 - ML4T
+
+Sistema de inversión cuantitativa basado en Machine Learning para CEDEARs utilizando la metodología Machine Learning for Algorithmic Trading (ML4T).
+
+## Objetivos
+
+- Ranking cross-sectional de activos.
+- Predicción de retornos a 5 días.
+- Selección del quintil superior (Q5).
+- Rebalanceo semanal.
+- Backtesting realista.
+- Evaluación mediante IC, Sharpe Ratio y Max Drawdown.
+
+## Tecnologías
+
+- Python
+- Polars
+- LightGBM
+- TA-Lib
+- Alphalens
+- Backtrader
+- Parquet
+
+## Estado
+
+🚧 En desarrollo

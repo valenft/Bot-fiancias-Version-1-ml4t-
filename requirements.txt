@@ -1,0 +1,12 @@
+numpy
+pandas
+polars
+pyarrow
+scipy
+scikit-learn
+matplotlib
+seaborn
+lightgbm
+ta-lib
+alphalens
+backtrader

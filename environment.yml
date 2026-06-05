@@ -1,0 +1,44 @@
+name: bot-finanzas-v1
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+
+  # Core data stack
+  - numpy
+  - pandas
+  - polars
+  - pyarrow
+  - scipy
+
+  # Machine learning
+  - scikit-learn
+  - lightgbm
+
+  # Trading / finance
+  - yfinance
+  - backtrader
+  - ta-lib # conda install -c conda-forge ta-lib
+
+  # Finance research
+  - alphalens-reloaded
+
+  # Visualization
+  - matplotlib
+
+  # Jupyter
+  - jupyterlab
+  - ipykernel
+
+  # Dev tools
+  - pytest
+  - black
+  - pre-commit
+
+  # pip-only packages (si alguno no está en conda-forge)
+  - pip
+  - pip:
+      - ta-lib
+
